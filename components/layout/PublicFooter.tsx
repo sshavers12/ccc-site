@@ -15,15 +15,15 @@ export function PublicFooter() {
                     <div className="space-y-4">
                         <h4 className="text-lg font-bold font-sans text-white">Service Times</h4>
                         <ul className="space-y-2 text-sm text-neutral-400">
-                            <li>Sunday Worship: 10:00 AM</li>
-                            <li>Sunday School: 9:00 AM</li>
+                            <li>Sunday Worship: 9:30 AM</li>
+                            {/* <li>Sunday School: 9:00 AM</li> Keeping hidden if not confirmed */}
                             <li>Bible Study: Wednesday 7:00 PM</li>
                         </ul>
                     </div>
                     <div className="space-y-4">
                         <h4 className="text-lg font-bold font-sans text-white">Location</h4>
                         <address className="text-sm text-neutral-400 not-italic">
-                            309 W 3rd St<br />
+                            308 W. 3rd Street<br />
                             Chester, PA 19013
                         </address>
                     </div>

@@ -50,21 +50,21 @@ export default function ContactPage() {
                                 <Mail className="mt-1 text-church-red" />
                                 <div>
                                     <h4 className="font-bold text-white">Email</h4>
-                                    <p className="text-neutral-400">info@ccchurch.com</p>
+                                    <p className="text-neutral-400">thechristianchurchofchester@gmail.com</p>
                                 </div>
                             </div>
                             <div className="flex items-start gap-4">
                                 <Phone className="mt-1 text-church-red" />
                                 <div>
                                     <h4 className="font-bold text-white">Phone</h4>
-                                    <p className="text-neutral-400">(610) 555-5555</p>
+                                    <p className="text-neutral-400">(610) 874-9690</p>
                                 </div>
                             </div>
                             <div className="flex items-start gap-4">
                                 <MapPin className="mt-1 text-church-red" />
                                 <div>
                                     <h4 className="font-bold text-white">Location</h4>
-                                    <p className="text-neutral-400">309 W 3rd St, Chester, PA 19013</p>
+                                    <p className="text-neutral-400">308 W. 3rd Street, Chester, PA 19013</p>
                                 </div>
                             </div>
                         </div>

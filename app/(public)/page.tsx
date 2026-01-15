@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ENDPOINTS } from "@/config/endpoints";
 import { Button } from "@/components/ui/button";
 import { Section } from "@/components/ui/section";
 import { H1, H2, H3, P, Scripture } from "@/components/ui/typography";
@@ -19,7 +20,7 @@ export default function HomePage() {
                 <div className="relative z-10 max-w-4xl space-y-6">
                     <H1 className="text-white">WELCOME HOME</H1>
                     <P className="text-xl text-neutral-300">
-                        Join us for worship this Sunday at 10:00 AM
+                        Join us for worship this Sunday at 9:30 AM
                     </P>
                     <div className="flex justify-center gap-4 pt-4">
                         <Button size="lg" className="rounded-full px-8 text-lg font-bold">
@@ -45,12 +46,20 @@ export default function HomePage() {
                 </div>
 
                 {/* Video Player Container */}
-                <div className="mt-8 aspect-video w-full overflow-hidden rounded-xl bg-neutral-900 shadow-2xl ring-1 ring-white/10">
-                    <div className="flex h-full items-center justify-center text-neutral-500">
-                        {/* Placeholder for YouTube Embed */}
-                        <div className="flex flex-col items-center gap-4">
-                            <Play size={48} className="text-white/20" />
-                            <p>Live Stream Player Placeholder</p>
+                <div className="mt-8 aspect-video w-full overflow-hidden rounded-xl bg-neutral-900 shadow-2xl ring-1 ring-white/10 relative">
+                    {/* Placeholder for real embed - for now linking to channel */}
+                    <div className="absolute inset-0 flex flex-col items-center justify-center gap-6 p-6 text-center">
+                        <Play size={64} className="text-church-red fill-church-red/20" />
+                        <div>
+                            <H3 className="text-white mb-2">Watch Live on YouTube</H3>
+                            <P className="text-neutral-400 max-w-md mx-auto mb-6">
+                                Join our live worship service streaming directly on our YouTube channel.
+                            </P>
+                            <a href={ENDPOINTS.PUBLIC.PUBLIC_LIVE_STREAM_ENDPOINT} target="_blank" rel="noopener noreferrer">
+                                <Button size="lg" className="gap-2">
+                                    <Play size={16} /> Go to Live Stream
+                                </Button>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -62,14 +71,13 @@ export default function HomePage() {
                     <div className="order-2 md:order-1">
                         <H2 className="text-white">A Message from Pastor</H2>
                         <Scripture className="text-neutral-400">
-                            "For where two or three gather in my name, there am I with them."
+                            "Come exactly as you are and let God do the rest."
                             <br />
-                            <span className="not-italic text-sm text-neutral-500 mt-2 block">— Matthew 18:20</span>
+                            <span className="not-italic text-sm text-neutral-500 mt-2 block">— Pastor Richie R. Thomas II</span>
                         </Scripture>
-                        <P className="text-neutral-300">
-                            We believe in the power of gathering. Whether you join us online or in person,
-                            you are part of a family that loves God and loves people. This week, we are expounding
-                            on the power of community in a fractured world.
+                        <P className="text-neutral-400">
+                            We are a God-fearing, Bible-based, no-frills, non-denominational Christian family.
+                            Whether you join us online or in person, you are welcome here.
                         </P>
                         <div className="mt-8">
                             <Button variant="white">Read This Week&apos;s Word</Button>
@@ -81,10 +89,10 @@ export default function HomePage() {
                         {/* TODO: Add Pastor Image */}
                     </div>
                 </div>
-            </Section>
+            </Section >
 
             {/* 4. WATCH LATEST WORD */}
-            <Section className="bg-neutral-950">
+            < Section className="bg-neutral-950" >
                 <div className="mb-8 flex items-center justify-between">
                     <H2 className="text-white">Watch Latest Word</H2>
                     <Link href="/watch" className="hidden md:block">
@@ -107,10 +115,10 @@ export default function HomePage() {
                         </Card>
                     ))}
                 </div>
-            </Section>
+            </Section >
 
             {/* 5. PRAYER WALL PREVIEW */}
-            <Section className="bg-church-red text-white">
+            < Section className="bg-church-red text-white" >
                 <div className="mx-auto max-w-3xl text-center">
                     <H2 className="text-white">How Can We Pray For You?</H2>
                     <P className="text-white/90">
@@ -134,10 +142,10 @@ export default function HomePage() {
                         </div>
                     </div>
                 </div>
-            </Section>
+            </Section >
 
             {/* 6. PLAN YOUR VISIT */}
-            <Section className="bg-black">
+            < Section className="bg-black" >
                 <div className="grid gap-12 md:grid-cols-2">
                     <div>
                         <H2 className="text-white">Plan Your Visit</H2>
@@ -150,7 +158,7 @@ export default function HomePage() {
                                 <Clock className="mt-1 text-church-red" />
                                 <div>
                                     <h4 className="font-bold text-white">Service Times</h4>
-                                    <p className="text-neutral-400">Sundays at 10:00 AM</p>
+                                    <p className="text-neutral-400">Sundays at 9:30 AM</p>
                                     <p className="text-neutral-400">Bible Study Wednesdays at 7:00 PM</p>
                                 </div>
                             </div>
@@ -158,7 +166,7 @@ export default function HomePage() {
                                 <MapPin className="mt-1 text-church-red" />
                                 <div>
                                     <h4 className="font-bold text-white">Location</h4>
-                                    <p className="text-neutral-400">309 W 3rd St, Chester, PA 19013</p>
+                                    <p className="text-neutral-400">308 W. 3rd Street, Chester, PA 19013</p>
                                 </div>
                             </div>
                         </div>
@@ -172,10 +180,10 @@ export default function HomePage() {
                         {/* Map or Building Image */}
                     </div>
                 </div>
-            </Section>
+            </Section >
 
             {/* 7. LIFE AT CCC (EVENTS) */}
-            <Section className="bg-neutral-950">
+            < Section className="bg-neutral-950" >
                 <div className="flex items-end justify-between mb-8">
                     <div>
                         <H2 className="text-white">Life at CCC</H2>
@@ -204,7 +212,7 @@ export default function HomePage() {
                         </Card>
                     ))}
                 </div>
-            </Section>
-        </div>
+            </Section >
+        </div >
     );
 }

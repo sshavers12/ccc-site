@@ -24,8 +24,8 @@ export default function VisitPage() {
                             <div>
                                 <H3 className="text-white">Service Times</H3>
                                 <ul className="mt-2 space-y-2 text-neutral-400">
-                                    <li><span className="font-bold text-white">Sundays:</span> 10:00 AM (Worship Service)</li>
-                                    <li><span className="font-bold text-white">Sundays:</span> 9:00 AM (Sunday School)</li>
+                                    <li><span className="font-bold text-white">Sundays:</span> 9:30 AM (Worship Service)</li>
+                                    {/* <li><span className="font-bold text-white">Sundays:</span> 9:00 AM (Sunday School)</li> */}
                                     <li><span className="font-bold text-white">Wednesdays:</span> 7:00 PM (Bible Study)</li>
                                 </ul>
                             </div>
@@ -37,7 +37,7 @@ export default function VisitPage() {
                             <div>
                                 <H3 className="text-white">Location</H3>
                                 <address className="mt-2 not-italic text-neutral-400">
-                                    309 W 3rd St<br />
+                                    308 W. 3rd Street<br />
                                     Chester, PA 19013
                                 </address>
                                 <Button variant="link" className="px-0 mt-2">Get Directions &rarr;</Button>

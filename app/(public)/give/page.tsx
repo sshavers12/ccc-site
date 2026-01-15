@@ -45,7 +45,7 @@ export default function GivePage() {
                         <h3 className="text-lg font-bold text-white mb-2">By Mail</h3>
                         <p className="text-neutral-400 text-sm">
                             Christian Church of Chester<br />
-                            309 W 3rd St, Chester, PA 19013
+                            308 W. 3rd Street, Chester, PA 19013
                         </p>
                     </div>
                 </div>

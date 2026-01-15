@@ -1,7 +1,7 @@
 export const ENDPOINTS = {
     PUBLIC: {
-        YOUTUBE_CHANNEL_ID: "", // TODO: Add Channel ID
-        PUBLIC_LIVE_STREAM_ENDPOINT: "", // TODO: Add Live Stream Endpoint
+        YOUTUBE_CHANNEL_ID: "UCFJAlBkU3_fq79MjYvOgcUQ",
+        PUBLIC_LIVE_STREAM_ENDPOINT: "https://www.youtube.com/@TheChristianChurchOfChester/streams",
         PUBLIC_SERMONS_ENDPOINT: "", // TODO: Add Sermons Endpoint
         PUBLIC_EVENTS_ENDPOINT: "", // TODO: Add Events Endpoint
         PUBLIC_PRAYER_ENDPOINT: "", // TODO: Add Prayer Endpoint
